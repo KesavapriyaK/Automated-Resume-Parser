@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Automated Resume Parser</title>
+</head>
+<body>
+    <h1>Automated Resume Parser</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="resume" accept=".pdf" required>
+        <button type="submit">Upload Resume</button>
+    </form>
+
+    {% if result %}
+    <h2>Resume Details</h2>
+    <p>Name: {{ result.name }}</p>
+    <p>Email: {{ result.email }}</p>
+    <p>Phone: {{ result.phone }}</p>
+    <p>Skills: {{ result.skills }}</p>
+    {% endif %}
+</body>
+</html>
